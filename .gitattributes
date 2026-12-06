@@ -1,0 +1,6 @@
+# Keep SHA-256 input and source manifests stable across Windows/Linux clones.
+* -text
+*.npz binary
+*.pt binary
+*.joblib binary
+*.png binary

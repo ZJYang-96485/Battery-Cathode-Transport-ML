@@ -1,0 +1,214 @@
+{
+  "research_archive": "ZJYang-96485/Physics-Informed-Neural-Network-and-Multiscale-Simulations-for-Lithium-Ion-Conductors",
+  "archive_commit": "8fcb692c18a98c2536ac273de618bd5d92ae1ecf",
+  "primary_checkpoint": "22N",
+  "sources": [
+    {
+      "source": "cuda/check_cuda.py",
+      "destination": "check_cuda.py",
+      "source_sha256": "5830cd12014fb2547e4c98289aeef93922f3a9adceaae0e4b0d593a56c85dc60"
+    },
+    {
+      "source": "cuda/common.py",
+      "destination": "common.py",
+      "source_sha256": "41208b647899ad5cbd5945017e2822a43355f71b32e27010b7d355d2d959f1ec"
+    },
+    {
+      "source": "cuda/infer.py",
+      "destination": "infer.py",
+      "source_sha256": "dc046cd1f8d2ca46d7e62229119a18d5422e25538a1e2b077eca455bb9cc5704"
+    },
+    {
+      "source": "cuda/materials_project.py",
+      "destination": "materials_project.py",
+      "source_sha256": "d9619e8215d4fb36e99ae52701db4a114a44b231544ae8c5dc027d0499f20d95"
+    },
+    {
+      "source": "cuda/neural_readout.py",
+      "destination": "neural_readout.py",
+      "source_sha256": "ba024dc1346b64c3425aa79188069cb33e747e3d683ff0a06ae5a3691bccd4bc"
+    },
+    {
+      "source": "cuda/predict.py",
+      "destination": "predict.py",
+      "source_sha256": "9224ee2a94bd01cf7226901d55e890db026f1b107ffdad8bfa3755ac3a2ab633"
+    },
+    {
+      "source": "cuda/run_cv.py",
+      "destination": "run_cv.py",
+      "source_sha256": "bc2b34abfcaad1e867f81168a61db95613025f56e998c35564307104f195add0"
+    },
+    {
+      "source": "cuda/verify_package.py",
+      "destination": "verify_package.py",
+      "source_sha256": "d6f89c3e2140929e20a4ca17b70cac37250dc401e1da69a7de7790fd23b9f608"
+    },
+    {
+      "source": "cuda/requirements-mp.txt",
+      "destination": "requirements-mp.txt",
+      "source_sha256": "0408428478011f147bf5b980a8a347f20199b86c001e598061d7cd8bbda733e1"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/data/Dataset_P_Qualified_Profile_Ranges_v1.csv",
+      "destination": "data/Dataset_P_Qualified_Profile_Ranges_v1.csv",
+      "source_sha256": "469483d222fe07b9a9343cc9e0c7aa6aafb39524e6dd36f0c563e90261340c28"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/data/frozen_endpoint_embeddings_v1.npz",
+      "destination": "data/frozen_endpoint_embeddings_v1.npz",
+      "source_sha256": "df38e2b9eaf2e553ca94cb531f3f8b7e3c61052b991aa6a605e1915a9eb266ac"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/group_registry.csv",
+      "destination": "group_registry.csv",
+      "source_sha256": "4992d7818297e69ae6dcd85e57ea2e4f31ac22dce9fa9003f6f915dc45159c09"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/locked_outer_splits.csv",
+      "destination": "locked_outer_splits.csv",
+      "source_sha256": "fa28c61bed82bbc1cf973518a90140e26345cf5f94543aea4673f6ae7429d9d0"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/locked_inner_splits.csv",
+      "destination": "locked_inner_splits.csv",
+      "source_sha256": "538d1e1f8c2da7a96060ed00370460d11b7d1c01578bfa926695e7372a75625a"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/refinement_feature_blocks.json",
+      "destination": "refinement_feature_blocks.json",
+      "source_sha256": "e6748019ca4df0ebdc072ee11c62b5e12b52a673d42d286cc67bd8750e1bd027"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/alternative_host_group_folds.csv",
+      "destination": "alternative_host_group_folds.csv",
+      "source_sha256": "4c9c903a371b735c83b270efca1044d6fd72f1cd3eb88e8e37438ef37e3b9070"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/protocol.json",
+      "destination": "protocol.json",
+      "source_sha256": "6279d8c68028ab3dfe076b1ce40008aad81544c895df2ed29611f2ee56d9c9a4"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/feature_availability_and_leakage.csv",
+      "destination": "data/feature_registry.csv",
+      "source_sha256": "d64068a0daea380972c0932c69fde049e2e75133fd685a58dd8a9485f6c8608d"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/model_metrics.csv",
+      "destination": "reference/model_metrics.csv",
+      "source_sha256": "008909efddaf818d4183a5bb11785fe238366235188664e36661763cecc1631f"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/fold_metrics.csv",
+      "destination": "reference/fold_metrics.csv",
+      "source_sha256": "46c60b2361a65461de5ae7524941eef50b4d4cf4b2e1d8d26d1e43495fd9fb30"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/paired_group_bootstrap.csv",
+      "destination": "reference/paired_group_bootstrap.csv",
+      "source_sha256": "4a3ec33b9d9c1a605a6ababb2830dfcf719c24ffa0266527678b2e884c8c9f93"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/uncertainty_calibration.csv",
+      "destination": "reference/uncertainty_calibration.csv",
+      "source_sha256": "909fd3d55ba90d37bafe49d9482695e91d83095b4e25a6ea5e4e4198027011ab"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/figures/CP22N_03_matched_model_comparison.png",
+      "destination": "figures/CP22N_03_matched_model_comparison.png",
+      "source_sha256": "5aa2b7d71c2928fae51667d3054655128ff5b24ba7de6760a6fc73663cf983d5"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/figures/CP22N_05_physics_ablation.png",
+      "destination": "figures/CP22N_05_physics_ablation.png",
+      "source_sha256": "233ad3fe8bd1aa01f151dff26e8696e3aa71099cefec4586480f8959aa8a2207"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/jobs/deployment_-1_BVSE/outer/GP_seed22301/model.json",
+      "destination": "pretrained/GP_seed22301/model.json",
+      "source_sha256": "02d3642cc5f4042f4b78b2a9a13f328119c54cb041a6e95c5e93021ce35850ef"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/jobs/deployment_-1_BVSE/outer/GP_seed22301/posterior.joblib",
+      "destination": "pretrained/GP_seed22301/posterior.joblib",
+      "source_sha256": "515f1b27a666122136950d20c31fc07579e47a3b4d19936f09203140fe157efd"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/jobs/deployment_-1_BVSE/outer/XGBoost_seed22301/model.json",
+      "destination": "pretrained/XGBoost_seed22301/model.json",
+      "source_sha256": "094ab0b1f4fc39d5b81b3aab4e177ecbf31c1e81d722c90b65c7b3f702732a79"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/jobs/deployment_-1_BVSE/outer/XGBoost_seed22301/posterior.joblib",
+      "destination": "pretrained/XGBoost_seed22301/posterior.joblib",
+      "source_sha256": "fb7102f43c4fac4fccba708bac99a57b6b1f1dbb3a760eaa1151b28904718ca3"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/jobs/deployment_-1_BVSE/outer/AIGINN_seed22301/model.json",
+      "destination": "pretrained/AIGINN_seed22301/model.json",
+      "source_sha256": "4f02138085e425f753cf1d4f9cce90f6e8aa722dad8075aa4ace69f43fa879fc"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/jobs/deployment_-1_BVSE/outer/AIGINN_seed22301/weights.pt",
+      "destination": "pretrained/AIGINN_seed22301/weights.pt",
+      "source_sha256": "13635b61b8da7d0ad2d2d2140ad316b86b19545094f283aa81808fc03e2a438e"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/jobs/deployment_-1_BVSE/outer/AIGINN_seed22301/transform.joblib",
+      "destination": "pretrained/AIGINN_seed22301/transform.joblib",
+      "source_sha256": "05e2376781305c06c9ddbc4376acbb8aa12b7c42fddc45be7425581efa798b73"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/jobs/deployment_-1_BVSE/outer/AIGINN_seed22302/model.json",
+      "destination": "pretrained/AIGINN_seed22302/model.json",
+      "source_sha256": "3c35dcef00a29361afc18f6e3ea3bf3b2ca5dc017bddee3cb55e3c7345db7de1"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/jobs/deployment_-1_BVSE/outer/AIGINN_seed22302/weights.pt",
+      "destination": "pretrained/AIGINN_seed22302/weights.pt",
+      "source_sha256": "575d9e2820a0fb4821797c1300845f9ed004f0f673a0ccf7cf59b15660ce9b5a"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/jobs/deployment_-1_BVSE/outer/AIGINN_seed22302/transform.joblib",
+      "destination": "pretrained/AIGINN_seed22302/transform.joblib",
+      "source_sha256": "05e2376781305c06c9ddbc4376acbb8aa12b7c42fddc45be7425581efa798b73"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/jobs/deployment_-1_BVSE/outer/AIGINN_seed22303/model.json",
+      "destination": "pretrained/AIGINN_seed22303/model.json",
+      "source_sha256": "04344cce3ad7d48ca49caf76a29746b8479dea96b28e5efd65d3dba8b551650c"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/jobs/deployment_-1_BVSE/outer/AIGINN_seed22303/weights.pt",
+      "destination": "pretrained/AIGINN_seed22303/weights.pt",
+      "source_sha256": "4c780fcf5b907ef072725cabf94391f1ea54fb67d0700759f421a6922381f9b9"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/jobs/deployment_-1_BVSE/outer/AIGINN_seed22303/transform.joblib",
+      "destination": "pretrained/AIGINN_seed22303/transform.joblib",
+      "source_sha256": "05e2376781305c06c9ddbc4376acbb8aa12b7c42fddc45be7425581efa798b73"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/models.py",
+      "destination": "models.py",
+      "source_sha256": "252483e9cbb6af06a3cf0f306c8e06c02210473d9f678f2f1b743e55b8d405a4",
+      "adaptation": "Explicit torch device handling; inherited architecture/configs unchanged; new fits versioned portable"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/train.py",
+      "destination": "train.py",
+      "source_sha256": "b484dfee66c466b6e6e0f35d4e526976995dcc554b3972c21f6de8477ccaa292"
+    },
+    {
+      "source": "results/ml/Checkpoint22/22N_Data_Efficient_Model_Refinement/jobs/deployment_-1_BVSE/outer/AIGINN_seed22301/weights.pt",
+      "destination": "model/weights.pt",
+      "source_sha256": "13635b61b8da7d0ad2d2d2140ad316b86b19545094f283aa81808fc03e2a438e"
+    }
+  ],
+  "local_adaptations": [
+    "Export portable preprocessing arrays",
+    "Explicit CPU/CUDA tensor placement",
+    "Standalone paths and selective CV entry point"
+  ],
+  "source_labels_modified": false
+}

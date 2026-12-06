@@ -1,0 +1,42 @@
+{
+  "version": "CP22N_portable_inference",
+  "features": [
+    "feat_mobile_ion_Na",
+    "robust_hop_length_A",
+    "feat_mobile_ion_density_1e22_cm3",
+    "feat_volume_per_atom_A3",
+    "cp19_host_Z_mean",
+    "cp19_host_Z_std",
+    "feat_host_fraction_O",
+    "feat_host_fraction_F",
+    "feat_host_fraction_P",
+    "sym_radial_distortion",
+    "sym_anion_Q4",
+    "sym_site_voronoi_A3",
+    "voro_min3_A3",
+    "voro_max3_A3",
+    "voro_mid_to_endpoint_mean",
+    "voro_relative_endpoint_asymmetry",
+    "segment_clearance_all_A",
+    "segment_covalent_clearance_A",
+    "edge_length_A",
+    "sym_face_effective_CN",
+    "e21_midpoint_face_effective_CN",
+    "sym_abs_delta_anion_CN",
+    "e21_midpoint_covalent_radius_A_solid_angle_mean",
+    "e21_midpoint_covalent_radius_A_solid_angle_std",
+    "e21_midpoint_electronegativity_solid_angle_mean",
+    "e21_midpoint_Z_solid_angle_std",
+    "e21_midpoint_H1_persistence_max_A",
+    "BVSE_input_eV"
+  ],
+  "config": {
+    "width": 32,
+    "depth": 2,
+    "dropout": 0.1,
+    "weight_decay": 0.001
+  },
+  "seed": 22301,
+  "target": "nonspin-PBE sampled-profile max-minus-min range,eV",
+  "fit_scope": "all 1681 development records; seen-record inference is not validation"
+}

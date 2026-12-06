@@ -1,0 +1,40 @@
+{
+  "version": "CP22N_v1",
+  "locked_UTC": "2026-12-06T01:21:54.285292+00:00",
+  "data_sha256": "469483d222fe07b9a9343cc9e0c7aa6aafb39524e6dd36f0c563e90261340c28",
+  "outer_sha256": "fa28c61bed82bbc1cf973518a90140e26345cf5f94543aea4673f6ae7429d9d0",
+  "inner_sha256": "538d1e1f8c2da7a96060ed00370460d11b7d1c01578bfa926695e7372a75625a",
+  "external_lock_sha256": "4ec8ddf1189e4f2409a244d0223c9408012cd520c31e1ef9c94d7b408bc5f77e",
+  "seeds": [
+    22301,
+    22302,
+    22303
+  ],
+  "primary_metric": "mean of per-held-out-group MAE",
+  "selection": "two inner group folds; configuration chosen without outer labels; seed 22301 for tuning",
+  "primary_schemes": [
+    "host_chemistry",
+    "framework"
+  ],
+  "tasks": [
+    "full",
+    "BVSE"
+  ],
+  "GP_optimization_iterations": 18,
+  "selection_budgets": [
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0
+  ],
+  "selection_seeds": [
+    22311,
+    22312,
+    22313
+  ],
+  "learning_curve_scope": "budget-local inner configuration selection",
+  "acquisition_scope": "retrospective; acquired labels only; fixed prespecified GP, same outer tests",
+  "histories_read_only": true,
+  "physical_simulations": 0
+}

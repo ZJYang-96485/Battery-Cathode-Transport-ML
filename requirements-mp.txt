@@ -1,0 +1,3 @@
+# Optional Materials Project access; not required for cached ML/CUDA checks.
+mp-api
+python-dotenv
